@@ -1,0 +1,20 @@
+﻿  Renderer.cpp
+C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(210,3): error C2662: 'void Renderer::AssembleTriangles(std::vector<Vec4,std::allocator<Vec4>> &,std::vector<Triangle,std::allocator<Triangle>> &,const unsigned int)': cannot convert 'this' pointer from 'const Renderer' to 'Renderer &'
+      C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(210,3):
+      Conversion loses qualifiers
+      C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.h(72,7):
+      see declaration of 'Renderer::AssembleTriangles'
+      C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(210,3):
+      while trying to match the argument list '(std::vector<Vec4,std::allocator<Vec4>>, std::vector<Triangle,std::allocator<Triangle>>, int)'
+  
+C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(356,34): warning C4244: '=': conversion from 'int' to '_Ty', possible loss of data
+C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(356,34): warning C4244:         with
+C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(356,34): warning C4244:         [
+C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(356,34): warning C4244:             _Ty=float
+C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(356,34): warning C4244:         ]
+C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(436,81): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(436,78): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(437,81): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(437,78): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(438,81): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\howes\OneDrive\Desktop\Graphics_engine_prototype\Graphics_engine_prototype\Graphics_engine_prototype\Renderer.cpp(438,78): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data

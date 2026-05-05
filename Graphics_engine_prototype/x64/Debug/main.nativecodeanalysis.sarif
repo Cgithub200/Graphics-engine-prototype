@@ -1,0 +1,331 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [
+        {
+          "ruleId": "C28251",
+          "message": {
+            "text": "Inconsistent annotation for 'WinMain': this instance has no annotations. See c:\\program files (x86)\\windows kits\\10\\include\\10.0.19041.0\\um\\winbase.h(1006). "
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                },
+                "region": {
+                  "startLine": 24,
+                  "startColumn": 12
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "WinMain",
+                  "decoratedName": "WinMain",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C6387",
+          "message": {
+            "text": "'pBackBuffer' could be '0':  this does not adhere to the specification for the function 'ID3D11Device::CreateRenderTargetView'. See line 0 for an earlier location where this can occur"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                },
+                "region": {
+                  "startLine": 124,
+                  "startColumn": 5,
+                  "endLine": 124,
+                  "endColumn": 60
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "initializeDirect3D",
+                  "decoratedName": "?initializeDirect3D@@YA_NPEAUHWND__@@@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 86,
+                            "startColumn": 26
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 87,
+                            "startColumn": 5
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 89,
+                            "startColumn": 21
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 90,
+                            "startColumn": 27
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 91,
+                            "startColumn": 26
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 92,
+                            "startColumn": 27
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 93,
+                            "startColumn": 21
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 94,
+                            "startColumn": 22
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 95,
+                            "startColumn": 26
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 96,
+                            "startColumn": 18
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 103,
+                            "startColumn": 13
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 116,
+                            "startColumn": 9
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 122,
+                            "startColumn": 22
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 123,
+                            "startColumn": 26
+                          }
+                        },
+                        "message": {
+                          "text": "'pBackBuffer' may be NULL"
+                        }
+                      },
+                      "kinds": [
+                        "declaration"
+                      ],
+                      "importance": "essential"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+                          },
+                          "region": {
+                            "startLine": 124,
+                            "startColumn": 36
+                          }
+                        },
+                        "message": {
+                          "text": "'pBackBuffer' should not be NULL, because this is not consistent with the SAL annotation on 'ID3D11Device::CreateRenderTargetView'"
+                        }
+                      },
+                      "kinds": [
+                        "usage"
+                      ],
+                      "importance": "essential"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "PREfast Code Analysis",
+          "version": "14.41.34120.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///C:/Users/howes/source/repos/Graphics_engine_prototype/Graphics_engine_prototype/main.cpp"
+          },
+          "roles": [
+            "analysisTarget",
+            "resultFile"
+          ],
+          "hashes": {
+            "sha-256": "76fdd38456ccbf81382aeb8bfd0521b858b2488f1f1a0b4e59a8058093624bf7"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/howes/source/repos/graphics_engine_prototype/graphics_engine_prototype/functions.h"
+          },
+          "hashes": {
+            "sha-256": "b58875119f576eaaea874ed9b7fe7667d38e0d36d4f61245dff32846e0f674f6"
+          }
+        }
+      ]
+    }
+  ]
+}
